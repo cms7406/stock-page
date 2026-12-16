@@ -3,9 +3,9 @@
   "shares": 25000,
   "tax_rate": 0.1,
   "stock_price_cny": 89.52,
-  "total_value_cny": 2237999.92,
+  "total_value_cny": 2238000.0,
   "cny_to_twd_rate": 4.938272,
-  "total_value_twd": 11051852.32,
-  "net_value_twd_after_tax": 9946667.09,
-  "updated_at": "2026-12-16 20:50:19"
+  "total_value_twd": 11051852.74,
+  "net_value_twd_after_tax": 9946667.46,
+  "updated_at": "2026-12-17 05:31:08"
 }
