@@ -2,10 +2,10 @@
   "stock_symbol": "301536.SZ",
   "shares": 25000,
   "tax_rate": 0.1,
-  "stock_price_cny": 87.19,
-  "total_value_cny": 2179750.06,
+  "stock_price_cny": 82.03,
+  "total_value_cny": 2050749.97,
   "cny_to_twd_rate": 4.926108,
-  "total_value_twd": 10737684.21,
-  "net_value_twd_after_tax": 9663915.79,
-  "updated_at": "2026-12-23 09:09:38"
+  "total_value_twd": 10102215.83,
+  "net_value_twd_after_tax": 9091994.25,
+  "updated_at": "2026-12-23 15:38:44"
 }
