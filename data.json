@@ -4,8 +4,8 @@
   "tax_rate": 0.1,
   "stock_price_cny": 82.03,
   "total_value_cny": 2050750.0,
-  "cny_to_twd_rate": 4.926108,
-  "total_value_twd": 10102215.98,
-  "net_value_twd_after_tax": 9091994.38,
-  "updated_at": "2026-12-24 05:04:45"
+  "cny_to_twd_rate": 4.930966,
+  "total_value_twd": 10112178.52,
+  "net_value_twd_after_tax": 9100960.67,
+  "updated_at": "2026-12-24 09:40:22"
 }
